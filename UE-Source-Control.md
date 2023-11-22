@@ -2,9 +2,32 @@
 
 We'll be using Unreal Engine's Source Control to handle checking out different files we're working on. This should limit people working on the same files to avoid any merge conflicts!
 
+## PLEASE READ THIS FIRST: Setup
+
+
+***
+### Pre-requisites
+
+- Each member working in the project will need to set this up on their local machine
+- Ensure that Git is installed on your system. If not, download and install it from [Git's official website](https://git-scm.com/).
+- Ensure you have access to the WinterJam repository
+***
+
+In the Unreal Editor, click on Source Control on the bottom-right of the editor and click on Connect to Source Control
+
+![Screenshot 2023-11-22 043032](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/9d22bfb0-cf52-4563-85c6-9ad8f1f999f1)
+
+In the prompt, select **Git (beta version)** as the **Provider**, confirm the Git Path points to the correct path, confirm the rest of the information is correct (specific to you). Finally, click on Accept Settings
+
+![Screenshot 2023-11-22 043453](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/3cc6ffe2-d09d-4d38-920c-0b1c852f1c3a)
+
+You can adjust any Source Control settings in your **Editor Preferences > Loading & Savings** section
+
+![Screenshot 2023-11-22 043736](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/cadb6977-2e1c-4005-9ae3-397cf412bedc)
+
 ## Adding a new file
 
-If you added a new file, you'll see a red plus in the top-right corner of the file that will be added
+If you added a new file, you'll see a red plus in the top-right corner of the asset that will be added
 
 ![Screenshot 2023-11-22 032847](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/dc13d65f-7070-4c3d-9d04-6134590b2aec)
 
