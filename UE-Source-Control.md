@@ -86,4 +86,4 @@ The asset should update by removing any status icons from the top-right corner
 ## Status Icons
 ![Screenshot 2023-11-22 032751](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/c2f5e531-ada4-4f3c-bf00-bb356891ba49)
 
-### More info [**here**](https://docs.unrealengine.com/5.1/en-US/source-control-in-unreal-engine/)
+## More info [**here**](https://docs.unrealengine.com/5.1/en-US/source-control-in-unreal-engine/)
