@@ -2,4 +2,43 @@
 
 We'll be using Unreal Engine's Source Control to handle checking out different files we're working on. This should limit people working on the same files to avoid any merge conflicts!
 
+## Adding a new file
+
+If you added a new file, you'll see a red plus in the top-right corner of the file that will be added
+
+![Screenshot 2023-11-22 032847](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/dc13d65f-7070-4c3d-9d04-6134590b2aec)
+
+You have the option to commit the file from the Unreal Editor at the bottom-right corner of the editor
+
+![Screenshot 2023-11-22 032927](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/30ee54d4-8de2-4c8e-8347-75a7d9bcadc1)
+
+You'll be prompted to add a description/commit message
+
+![Screenshot 2023-11-22 032949](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/5b7ed997-e0b0-4451-9cf3-192dc58974bd)
+
+Once you click Submit, you'll see a message that it was committed to your branch
+
+![Screenshot 2023-11-22 032957](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/38bdafba-1951-492a-97a5-c2986825a2cd)
+
+You can confirm this by looking in the history in the GitHub Desktop UI > History
+
+![Screenshot 2023-11-22 033040](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/6237e883-c680-4230-899e-928c9a277bb1)
+
+```
+NOTE: You don't have to commit anything in the Unreal Editor if you prefer using the GitHub Desktop UI since this will still show up as a new file
+```
+
+## File checked out by you
+
+You'll see a red checkmark in the top-right corner of the file if you've made any modifications to the file
+
+![Screenshot 2023-11-22 033142](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/0376a7d5-eb6b-4070-9495-2a29ac285942)
+
+You can either commit this change in the Unreal Editor or use the GitHub Desktop UI. Below is an example of the change in the GitHub Desktop UI
+
+![Screenshot 2023-11-22 033236](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/450e6617-6065-4730-9400-74aeaf84bf64)
+
+## Status Icons
+![Screenshot 2023-11-22 032751](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/c2f5e531-ada4-4f3c-bf00-bb356891ba49)
+
 ### More info [**here**](https://docs.unrealengine.com/5.1/en-US/source-control-in-unreal-engine/)
