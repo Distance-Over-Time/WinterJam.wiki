@@ -1,6 +1,6 @@
 # Unreal Engine Source Control
 
-We'll be using Unreal Engine's Source Control to handle checking out different files we're working on. This should limit people working on the same files to avoid any merge conflicts!
+We'll be using Unreal Engine's Source Control to handle checking out different files we're working on. This should prevent people working on the same files to avoid any merge conflicts!
 
 ## PLEASE READ THIS FIRST: Setup
 
