@@ -6,7 +6,7 @@ We'll be using Unreal Engine's Source Control to handle checking out different f
 
 
 ***
-### Pre-requisites
+Pre-requisites
 
 - Each member working in the project will need to set this up on their local machine
 - Ensure that Git is installed on your system. If not, download and install it from [Git's official website](https://git-scm.com/).
