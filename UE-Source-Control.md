@@ -61,7 +61,7 @@ You can either commit this change in the Unreal Editor or use the GitHub Desktop
 
 ## Checking the diff
 
-You can check to see what you've changed in the file by right-clicking on an asset and clicking on Diff against depot
+You can check to see what you've changed in the file by right-clicking on an asset and clicking on **Diff Against Depot**
 
 ![Screenshot 2023-11-22 035014](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/430251b7-871b-4d4a-aba3-cca9d85c8e58)
 
