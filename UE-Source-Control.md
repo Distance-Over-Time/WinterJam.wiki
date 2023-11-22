@@ -48,6 +48,20 @@ The areas changed are in yellow text on the left. Selecting this will display th
 
 ![Screenshot 2023-11-22 035037](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/dddc3a75-1912-427c-b834-87364892a33f)
 
+## Revert changes
+
+You can also revert changes by right-clicking on the asset and selecting Source Control > Revert
+
+![Screenshot 2023-11-22 035612](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/a622011b-6c04-4249-9155-a35eb7ff3c1e)
+
+This will open a prompt to select any files you want to revert
+
+![Screenshot 2023-11-22 035624](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/49a7ed54-aeef-4d12-886e-1ab00aa32292)
+
+The asset should update by removing any status icons from the top-right corner
+
+![Screenshot 2023-11-22 035637](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/72461fc9-b93c-4246-94ee-8b36c671e2db)
+
 ## Status Icons
 ![Screenshot 2023-11-22 032751](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/c2f5e531-ada4-4f3c-bf00-bb356891ba49)
 
