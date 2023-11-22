@@ -47,9 +47,7 @@ You can confirm this by looking in the history in the GitHub Desktop UI > Histor
 
 ![Screenshot 2023-11-22 033040](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/6237e883-c680-4230-899e-928c9a277bb1)
 
-```
-NOTE: You don't have to commit anything in the Unreal Editor if you prefer using the GitHub Desktop UI since this will still show up as a new file
-```
+_**NOTE: You don't have to commit anything in the Unreal Editor if you prefer using the GitHub Desktop UI since this will still show up as a new file**_
 
 ## File checked out by you
 
