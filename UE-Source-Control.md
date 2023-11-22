@@ -38,6 +38,16 @@ You can either commit this change in the Unreal Editor or use the GitHub Desktop
 
 ![Screenshot 2023-11-22 033236](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/450e6617-6065-4730-9400-74aeaf84bf64)
 
+## Checking the diff
+
+You can check to see what you've changed in the file by right-clicking on an asset and clicking on Diff against depot
+
+![Screenshot 2023-11-22 035014](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/430251b7-871b-4d4a-aba3-cca9d85c8e58)
+
+The areas changed are in yellow text on the left. Selecting this will display the diff
+
+![Screenshot 2023-11-22 035037](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/dddc3a75-1912-427c-b834-87364892a33f)
+
 ## Status Icons
 ![Screenshot 2023-11-22 032751](https://github.com/Distance-Over-Time/WinterJam/assets/20312973/c2f5e531-ada4-4f3c-bf00-bb356891ba49)
 
